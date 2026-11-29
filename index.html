@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional portfolio of a B.Tech Information Technology student showcasing projects, skills and innovation." />
+  <title>Portfolio | B.Tech Information Technology</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+  </script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">S</span><span>PORTFOLIO<span class="dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse"></span> B.TECH INFORMATION TECHNOLOGY</div>
+        <p class="intro">Hello, I'm</p>
+        <h1> an aspiring <span class="gradient-text">IT Professional.</span></h1>
+        <p class="hero-description">I enjoy turning ideas into practical digital solutions through software development, artificial intelligence and emerging technologies.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="btn btn-secondary" href="#contact">Let's connect</a>
+        </div>
+        <div class="hero-meta"><span><i></i> Curious mind</span><span><i></i> Problem solver</span><span><i></i> Continuous learner</span></div>
+      </div>
+      <div class="hero-visual reveal"><canvas id="hero3d" aria-label="Interactive 3D technology animation"></canvas>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="photo-frame"><img src="assets/profile.webp" alt="Professional portrait" /></div>
+        <div class="floating-card card-code"><span class="mini-icon">⌘</span><div><b>Build</b><small>Learn · Create · Improve</small></div></div>
+        <div class="floating-card card-ai"><span class="mini-icon">✳</span><div><b>AI + Innovation</b><small>Ideas into solutions</small></div></div>
+        <div class="visual-caption">CREATIVITY MEETS TECHNOLOGY</div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Driven by curiosity.<br><span class="gradient-text">Focused on creating.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="lead">I am a B.Tech Information Technology student interested in building useful, user-focused technology.</p>
+          <p>My interests include programming, web development, AI/ML, computer vision and IoT-based systems. I enjoy exploring real-world problems, developing project ideas and learning the tools needed to turn them into working prototypes.</p>
+          <p>I believe in learning by building, improving through feedback and creating technology that can make a meaningful difference.</p>
+        </div>
+        <div class="about-stats reveal">
+          <div class="stat-card"><strong>01</strong><span>Explore</span><small>Understand real problems</small></div>
+          <div class="stat-card"><strong>02</strong><span>Build</span><small>Develop practical solutions</small></div>
+          <div class="stat-card"><strong>03</strong><span>Improve</span><small>Learn and iterate continuously</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow">WHAT I WORK WITH</p><h2>Skills & <span class="gradient-text">toolkit.</span></h2><p class="section-sub">Technologies and areas I have explored through learning and projects.</p></div>
+      <div class="skill-groups">
+        <article class="skill-card reveal"><div class="skill-icon">⌨</div><h3>Programming</h3><div class="tags"><span>Python</span><span>Java</span><span>JavaScript</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">◈</div><h3>Web Development</h3><div class="tags"><span>HTML</span><span>CSS</span><span>Responsive UI</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">✳</div><h3>AI & Data</h3><div class="tags"><span>Machine Learning</span><span>Scikit-learn</span><span>OpenCV</span><span>SHAP</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">⌁</div><h3>IoT & Hardware</h3><div class="tags"><span>ESP32</span><span>BLE</span><span>MPU6050</span><span>Sensor Integration</span></div></article>
+      </div>
+      <p class="skill-note">Skills reflect areas explored in coursework and project development; proficiency grows with hands-on practice.</p>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">SELECTED WORK</p><h2>Projects & <span class="gradient-text">ideas.</span></h2><p class="section-sub">A selection of my academic projects, prototypes and solution concepts.</p></div>
+      <div class="project-grid">
+        <article class="project-card featured reveal">
+          <div class="project-top"><span class="project-number">01 / HEALTH TECH</span><span class="status status-progress">Prototype / development</span></div>
+          <div class="project-art art-health"><div class="art-orb">✚</div><div class="art-label">OA<span>-</span>GUARD</div><div class="art-lines"></div></div>
+          <div class="project-content"><h3>OA-Guard</h3><p class="project-tagline">AI-Assisted Early Detection and Prevention System for Osteoarthritis</p><p>A concept and prototype platform combining health questionnaires, WOMAC assessment and wearable movement data to estimate OA risk and support early awareness.</p>
+          <ul><li>Wearable sensing concept using ESP32, MPU6050, flex and pressure sensors</li><li>Explores gait patterns, movement symmetry and longitudinal tracking</li><li>Planned ML risk estimation with explainability and prevention guidance</li></ul>
+          <div class="tags"><span>Python</span><span>Scikit-learn</span><span>ESP32</span><span>IoT</span><span>SHAP</span></div></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-top"><span class="project-number">02 / SUSTAINABILITY</span><span class="status status-concept">Project concept</span></div>
+          <div class="project-art art-bin"><div class="bin-visual"><span>♻</span><i></i></div><div class="art-label">SMARTBIN AI</div></div>
+          <div class="project-content"><h3>SmartBin AI</h3><p class="project-tagline">AI-powered waste identification and sorting</p><p>A smart waste-management concept using computer vision, sensors and automation to identify and separate recyclable waste streams.</p>
+          <ul><li>Explores classification of plastic, glass, metal, paper and e-waste</li><li>OpenCV-based image recognition concept</li><li>Designed to support municipalities and recycling units</li></ul>
+          <div class="tags"><span>Python</span><span>OpenCV</span><span>AI/ML</span><span>IoT</span></div></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-top"><span class="project-number">03 / WEB APPLICATION</span><span class="status status-mini">Mini-project</span></div>
+          <div class="project-art art-expense"><div class="expense-window"><div class="window-dots">•••</div><div class="expense-bars"><i></i><i></i><i></i><i></i><i></i></div><div class="expense-line"></div></div><div class="art-label">SPEND SMARTER</div></div>
+          <div class="project-content"><h3>Smart Expense Tracker</h3><p class="project-tagline">Track expenses. Understand spending.</p><p>A web-based mini-project idea focused on recording expenses and presenting spending insights to help users understand their money habits.</p>
+          <ul><li>Expense tracking and category-wise organization</li><li>Spending summaries and visual insights</li><li>Designed with a simple, accessible user experience</li></ul>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-top"><span class="project-number">04 / EDTECH & AUTOMATION</span><span class="status status-concept">Solution concept</span></div>
+          <div class="project-art art-apa"><div class="doc-visual"><b>✓</b><i></i><i></i><i></i></div><div class="art-label">VERIFY BEFORE UPLOAD</div></div>
+          <div class="project-content"><h3>APAAR Student Data Verification</h3><p class="project-tagline">Pre-upload validation for reliable student records</p><p>An academic solution concept to validate student information and documents before submission to an official portal, helping reduce errors and repeated corrections.</p>
+          <ul><li>Pre-upload checks for completeness and consistency</li><li>Student data management and verification workflow</li><li>Compliance-oriented alerts and review dashboard concept</li></ul>
+          <div class="tags"><span>Web Development</span><span>Data Validation</span><span>Workflow Design</span></div></div>
+        </article>
+      </div>
+      <p class="project-disclaimer">Project status is labelled individually. Concepts and prototypes are presented as work in progress, not as fully deployed products.</p>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="section-heading reveal"><p class="eyebrow">MY JOURNEY</p><h2>Learning with <span class="gradient-text">purpose.</span></h2></div>
+      <div class="journey-card reveal"><div class="journey-marker"></div><div><span class="journey-label">EDUCATION</span><h3>B.Tech — Information Technology</h3><p>Nehru Institute of Engineering and Technology · Undergraduate student</p><p class="muted">Building a foundation in programming, computing concepts and practical technology development.</p></div></div>
+      <div class="philosophy reveal"><span>MY PHILOSOPHY</span><p>Learn Today <b>→</b> Innovate Tomorrow <b>→</b> Lead the Future.</p></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel reveal"><p class="eyebrow">HAVE AN IDEA?</p><h2>Let's create something<br><span class="gradient-text">meaningful.</span></h2><p>I'm open to learning opportunities, collaborations and conversations about technology and innovation.</p>
+        <div class="contact-links">
+          <a href="mailto:muthu897371@gmail.com" class="contact-link"><span>✉</span><div><small>EMAIL</small><b>muthu897371@gmail.com</b></div><em>↗</em></a>
+          <a href="https://www.linkedin.com/in/mutharasi-m-ba6457383" target="_blank" rel="noreferrer" class="contact-link"><span>in</span><div><small>LINKEDIN</small><b>linkedin.com/in/mutharasi-m-ba6457383</b></div><em>↗</em></a>
+          <a href="https://github.com/muthu897371-prog" target="_blank" rel="noreferrer" class="contact-link"><span>⌘</span><div><small>GITHUB</small><b>github.com/muthu897371-prog</b></div><em>↗</em></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">S</span><span>PORTFOLIO<span class="dot">.</span></span></a><span>Designed with curiosity & code.</span><span>© <span id="year"></span></span></footer>
+  <script src="script.js"></script>
+  <script type="module" src="three-scene.js"></script>
+</body>
+</html>
